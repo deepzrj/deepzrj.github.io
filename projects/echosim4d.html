@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Connecting dynamic ultrasound data, physical sensing, and interactive training. A project by Deepthy Rose Jose.">
+  <meta name="theme-color" content="#f3ecdf">
+  <title>CardioSim / EchoSim4D · Deepthy Rose Jose</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Inter:wght@400..650&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="../index.html">Deepthy Rose Jose</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../research.html" aria-current="page">Research</a>
+        <a href="../publications.html">Publications</a>
+        <a href="../atelier.html">Atelier</a>
+        <a href="../about.html">About</a>
+        <a href="../assets/Deepthy-Rose-Jose-CV.pdf">CV</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="shell case" id="main" tabindex="-1">
+    <header class="case-header">
+      <a class="case-back" href="../research.html#projects">All projects</a>
+      <h1>CardioSim / EchoSim4D</h1>
+      <p class="case-deck">Connecting dynamic ultrasound data, physical sensing, and interactive training.</p>
+      <dl class="case-meta">
+        <div><dt>Context</dt><dd>MS (Research), IIT Madras</dd></div>
+        <div><dt>Period</dt><dd>2021–2023 · related publications 2024–2026</dd></div>
+        <div><dt>My role</dt><dd>Simulator design & development</dd></div>
+      </dl>
+      <div class="link-row"><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Published paper</a><a href="https://arxiv.org/abs/2412.06271">EchoSim4D preprint</a><a href="../assets/publications.bib">BibTeX citation</a><a href="https://deepzrj.com/images/portfolio/3cardiosim/4.mp4">Watch original demo</a></div>
+    </header>
+    <div class="case-gallery">
+      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/cardiosim-4d.jpg"><source src="../assets/media/cardiosim-4d.mp4" type="video/mp4"></video></div><figcaption>Unity editor recording: a 4D ultrasound volume streamed through VTK and resliced in real time.</figcaption></figure>
+      <figure><div class="media"><img src="../assets/cardiosim.png" alt="CardioSim interface with ultrasound views and the virtual probe." loading="lazy"></div><figcaption>CardioSim interface with ultrasound views and the virtual probe.</figcaption></figure>
+    </div>
+    <p class="aside">Clips are short, silent excerpts of the original project recordings.</p>
+    <div class="case-body">
+      <section><h2>The question</h2><p>How can time-varying ultrasound data become an interactive training environment? My master’s work explored the visualization and interaction infrastructure needed to practice neonatal echocardiography with a physical probe and a simulated view.</p></section>
+<section><h2>What I built</h2><p>I designed and developed the simulator software and a pipeline for transferring and rendering 4D DICOM voxel data in Unity using the Visualization Toolkit (VTK) and C#. The setup paired volumetric visualization with custom probe hardware, including a 3D-printed probe, an MPU-6050, and Hall sensors.</p><div class="flow"><div><strong>Represent</strong><small>3D ultrasound volumes over time</small></div><div><strong>Render</strong><small>VTK processing and Unity visualization</small></div><div><strong>Interact</strong><small>Physical probe input and virtual views</small></div></div><p>The original project website documents Unity, VTK, Blender, Philips tooling, and 3D Slicer in the software workflow. The related EchoSim4D preprint describes a later system configuration; hardware details should be read in the context of each version.</p></section>
+<section><h2>My contribution</h2><ul><li>Developed the volumetric visualization and data-transfer pipeline for the simulator.</li><li>Integrated physical probe input with the interactive environment.</li><li>Worked across software, sensing, and the practical constraints of a medical training prototype.</li></ul><p>This work was undertaken at IIT Madras with M. Manivannan and clinical mentor Venkataseshan Sundaram at PGIMER.</p></section>
+<section><h2>Research output</h2><p>I am first author of <em>Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</em>, published in the HCII 2025 Late Breaking Papers proceedings by Springer in January 2026. The related <em>EchoSim4D</em> preprint was submitted to arXiv in December 2024.</p><p>These are outputs from the same research line. The system is presented as a proof of concept; planned deployment and prototype evaluation are distinct from established clinical impact.</p></section>
+<section class="case-callout"><h2>Connection to robotics & AI</h2><p>The transferable foundation is a perception–representation–interaction pipeline: handling spatial data, mapping sensor input into a simulation, and creating a system people can use. I want to extend that experience toward simulation environments and human interaction for intelligent embodied systems.</p></section>
+      <div class="link-row case-next">
+        <a href="../research.html#projects">More projects</a>
+        <a href="mailto:deepzrj.official@gmail.com">Discuss this project</a>
+      </div>
+    </div>
+  </main>
+  <footer class="shell footer">
+    <p>© <span id="year">2026</span> Deepthy Rose Jose</p>
+    <a href="../index.html">Home</a>
+  </footer>
+</body>
+</html>
