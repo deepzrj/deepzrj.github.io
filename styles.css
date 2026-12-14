@@ -99,6 +99,8 @@ main:focus { outline: none; }
 
 /* ——— home ——— */
 .hero { max-width: 46rem; padding-block: clamp(3rem, 9vw, 6rem) 2.5rem; }
+/* home-page sections share the intro's column */
+.home-section { max-width: 46rem; }
 .hero h1 { margin-bottom: .9rem; font-size: clamp(2.3rem, 5.2vw, 3.4rem); }
 .eyebrow, .venue, time, .tags, .plaque { font-family: var(--mono); }
 .eyebrow { margin: 0 0 1.4rem; font-size: .76rem; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
@@ -116,8 +118,6 @@ h1 { margin: 0 0 1.4rem; font: 500 clamp(2.9rem, 7.5vw, 4.9rem)/.98 var(--serif)
 .page-header h1 { font-size: clamp(2.6rem, 6vw, 4rem); margin-bottom: .8rem; }
 .page-lede { font: italic 1.35rem/1.45 var(--serif); color: var(--ink-2); margin: 0; max-width: 40rem; }
 .page .section:first-of-type, .section-first { border-top: 0; padding-top: 1.5rem; }
-.about-intro p { color: var(--ink-2); max-width: 42rem; }
-.about-intro p:first-child { font: 1.25rem/1.5 var(--serif); color: var(--ink); }
 
 /* ——— fresco ——— */
 .fresco { padding-block: 1rem 3rem; }
@@ -205,65 +205,6 @@ h3 a:hover { color: var(--terracotta); background-size: 100% 1px; }
 .sketch .sk-ink { fill: none; stroke: var(--terracotta); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .sketch .sk-label { font: 12px var(--mono); fill: var(--muted); text-anchor: middle; }
 
-/* About timeline */
-.path-timeline { display: grid; gap: 1.6rem; }
-.path-track { --path-accent: var(--terracotta); }
-.path-education { --path-accent: var(--lapis); }
-.path-track h3 { margin: 0 0 .75rem; color: var(--path-accent); }
-.path-entries { display: grid; gap: .65rem; list-style: none; margin: 0; padding: 0; }
-.path-entry {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  gap: .85rem;
-  padding: .75rem .9rem;
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  background: var(--paper);
-}
-.path-logo {
-  display: grid;
-  place-items: center;
-  width: 4.25rem;
-  height: 3.25rem;
-  padding: .25rem;
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  background: #fff;
-}
-.path-logo img { width: auto; max-height: 2.5rem; }
-.path-logo-pair { align-content: center; gap: .05rem; }
-.path-logo-pair img { max-height: 1.2rem; }
-.path-entry strong { display: block; font: 600 1.25rem/1.15 var(--serif); }
-.path-entry p { margin: .15rem 0; font-size: .875rem; line-height: 1.4; color: var(--ink-2); }
-.path-date, .path-years { font: .75rem/1.4 var(--mono); color: var(--muted); }
-.path-date { display: block; margin-top: .25rem; }
-.path-years { display: none; }
-
-@supports (grid-template-rows: subgrid) {
-  @media screen and (min-width: 760px) {
-    .path-timeline {
-      grid-template-columns: minmax(0, 1fr) 4.5rem minmax(0, 1fr);
-      grid-template-rows: auto repeat(4, auto);
-      gap: .65rem .75rem;
-    }
-    .path-track, .path-entries, .path-years { display: grid; grid-template-rows: subgrid; }
-    .path-track { grid-row: 1 / -1; }
-    .path-work { grid-column: 1; }
-    .path-education { grid-column: 3; }
-    .path-track h3 { margin: 0 0 .15rem; }
-    .path-entries, .path-years { grid-row: 2 / -1; }
-    .path-years {
-      grid-column: 2;
-      place-items: center;
-      background: linear-gradient(var(--rule), var(--rule)) center / 1px 75% no-repeat;
-    }
-    .path-years span { padding: .25rem .35rem; background: var(--plaster); }
-    .path-education-masters { grid-row: 2 / 4; }
-    .path-education-bachelors { grid-row: 4; }
-  }
-}
-
 /* atelier */
 .atelier { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .tile { margin: 0; display: flex; flex-direction: column; gap: .6rem; }
@@ -274,8 +215,7 @@ h3 a:hover { color: var(--terracotta); background-size: 100% 1px; }
 .tile-text { padding: 1rem 1.1rem; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; justify-content: space-between; }
 .tile-mark { font: italic 500 2.1rem/1 var(--serif) !important; color: var(--terracotta) !important; opacity: .85; }
 
-/* contact & footer */
-.contact p { font: 1.3rem/1.5 var(--serif); max-width: 40rem; margin: 0; }
+/* footer */
 .footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 2rem 3rem; border-top: 1px solid var(--rule); font-size: .8rem; color: var(--muted); }
 .footer p { margin: 0; }
 
@@ -319,7 +259,7 @@ h3 a:hover { color: var(--terracotta); background-size: 100% 1px; }
 }
 @media (max-width: 680px) {
   body { font-size: 1rem; }
-  #experience, #education { scroll-margin-top: 1.25rem; }
+  #news { scroll-margin-top: 1.25rem; }
   .pub, .project { grid-template-columns: 1fr; gap: 1rem; }
   .news li { grid-template-columns: 1fr; gap: .1rem; }
   .plaque { grid-template-columns: 1fr; }
@@ -346,10 +286,6 @@ h3 a:hover { color: var(--terracotta); background-size: 100% 1px; }
   body::before, .masthead, .theme-toggle, .fresco-button, .skip-link, .media::after { display: none !important; }
   body { background: #fff; color: #000; }
   .section { break-inside: avoid; }
-  .path-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .path-track { --path-accent: #000; }
-  .path-entry { break-inside: avoid; background: #fff; border-color: #bbb; }
-  .path-entry p, .path-date { color: #333; }
   a { color: inherit; }
   .contact-row a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .75em; }
 }
