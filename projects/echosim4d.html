@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Connecting dynamic ultrasound data, physical sensing, and interactive training. A project by Deepthy Rose Jose.">
+  <meta name="description" content="A neonatal echocardiography trainer: a 3D-printed probe drives a live 4D ultrasound volume in Unity. A project by Deepthy Rose Jose.">
   <meta name="theme-color" content="#f6f7f9">
   <title>CardioSim / EchoSim4D · Deepthy Rose Jose</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -34,28 +34,19 @@
     <header class="case-header">
       <a class="case-back" href="../research.html#projects">All projects</a>
       <h1>CardioSim / EchoSim4D</h1>
-      <p class="case-deck">Connecting dynamic ultrasound data, physical sensing, and interactive training.</p>
-      <dl class="case-meta">
-        <div><dt>Context</dt><dd>MS (Research), IIT Madras</dd></div>
-        <div><dt>Period</dt><dd>2021–2023 · related publications 2024–2026</dd></div>
-        <div><dt>My role</dt><dd>Simulator design & development</dd></div>
-      </dl>
-      <div class="link-row"><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Published paper</a><a href="https://arxiv.org/abs/2412.06271">EchoSim4D preprint</a><a href="../assets/publications.bib">BibTeX citation</a><a href="https://deepzrj.com/images/portfolio/3cardiosim/4.mp4">Watch original demo</a></div>
+      <p class="case-deck">A neonatal echocardiography trainer: a 3D-printed probe drives a live 4D ultrasound volume in Unity.</p>
+      <div class="link-row"><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Paper</a><a href="https://arxiv.org/abs/2412.06271">Preprint</a><a href="../assets/publications.bib">BibTeX</a><a href="https://deepzrj.com/images/portfolio/3cardiosim/4.mp4">Original demo video</a></div>
     </header>
     <div class="case-gallery">
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/cardiosim-4d.jpg"><source src="../assets/media/cardiosim-4d.mp4" type="video/mp4"></video></div><figcaption>Unity editor recording: a 4D ultrasound volume streamed through VTK and resliced in real time.</figcaption></figure>
-      <figure><div class="media"><img src="../assets/cardiosim.png" alt="CardioSim interface with ultrasound views and the virtual probe." loading="lazy"></div><figcaption>CardioSim interface with ultrasound views and the virtual probe.</figcaption></figure>
+      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/cardiosim-4d.jpg"><source src="../assets/media/cardiosim-4d.mp4" type="video/mp4"></video></div><figcaption>A 4D ultrasound volume streamed through VTK and resliced in real time in Unity.</figcaption></figure>
+      <figure><div class="media"><img src="../assets/cardiosim.png" alt="The CardioSim interface, with ultrasound views and the virtual probe." loading="lazy"></div><figcaption>The CardioSim interface, with ultrasound views and the virtual probe.</figcaption></figure>
     </div>
-    <p class="aside">Clips are short, silent excerpts of the original project recordings.</p>
     <div class="case-body">
-      <section><h2>The question</h2><p>How can time-varying ultrasound data become an interactive training environment? My master’s work explored the visualization and interaction infrastructure needed to practice neonatal echocardiography with a physical probe and a simulated view.</p></section>
-<section><h2>What I built</h2><p>I designed and developed the simulator software and a pipeline for transferring and rendering 4D DICOM voxel data in Unity using the Visualization Toolkit (VTK) and C#. The setup paired volumetric visualization with custom probe hardware, including a 3D-printed probe, an MPU-6050, and Hall sensors.</p><div class="flow"><div><strong>Represent</strong><small>3D ultrasound volumes over time</small></div><div><strong>Render</strong><small>VTK processing and Unity visualization</small></div><div><strong>Interact</strong><small>Physical probe input and virtual views</small></div></div><p>The original project website documents Unity, VTK, Blender, Philips tooling, and 3D Slicer in the software workflow. The related EchoSim4D preprint describes a later system configuration; hardware details should be read in the context of each version.</p></section>
-<section><h2>My contribution</h2><ul><li>Developed the volumetric visualization and data-transfer pipeline for the simulator.</li><li>Integrated physical probe input with the interactive environment.</li><li>Worked across software, sensing, and the practical constraints of a medical training prototype.</li></ul><p>This work was undertaken at IIT Madras with clinical mentor Venkataseshan Sundaram at PGIMER.</p></section>
-<section><h2>Research output</h2><p>I am first author of <em>Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</em>, published in the HCII 2025 Late Breaking Papers proceedings by Springer in January 2026. The related <em>EchoSim4D</em> preprint was submitted to arXiv in December 2024.</p><p>These are outputs from the same research line. The system is presented as a proof of concept; planned deployment and prototype evaluation are distinct from established clinical impact.</p></section>
-      <div class="link-row case-next">
-        <a href="../research.html#projects">More projects</a>
-        <a href="mailto:deepzrj.official@gmail.com">Discuss this project</a>
-      </div>
+      <p>CardioSim was my master’s project at IIT Madras: a simulator for targeted neonatal echocardiography. You move a physical probe, and the ultrasound view on screen follows it through a heart volume that changes over time.</p>
+<section><h2>How it works</h2><p>The ultrasound data is 4D: a 3D DICOM volume recorded over time. I wrote the pipeline that carries those voxels from the Visualization Toolkit (VTK) into Unity in C# and renders them in real time, so the view can be resliced as the probe moves. The probe is 3D-printed, with an MPU-6050 motion sensor and Hall-effect sensors inside, and works alongside a 3-DOF haptic system.</p></section>
+<section><h2>Testing it with clinicians</h2><p>With my clinical mentor, Dr. Venkataseshan Sundaram at PGIMER Chandigarh, I designed a validation study with 10 postgraduate medical trainees, who assessed the simulator on several dimensions of validity, and I ran the statistical analysis.</p></section>
+<section><h2>Papers</h2><p>The simulator is described in <a href="https://doi.org/10.1007/978-3-032-13012-9_19">Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</a> (HCII 2025, Springer LNCS). <a href="https://arxiv.org/abs/2412.06271">EchoSim4D</a>, a preprint on arXiv, describes a later, gamified version of the trainer.</p></section>
+      <p class="case-next"><a href="../research.html#projects">More projects</a></p>
     </div>
   </main>
   <footer class="shell footer">

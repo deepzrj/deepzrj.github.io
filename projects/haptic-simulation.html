@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Exploring physical feedback and immersive interaction for procedural training. A project by Deepthy Rose Jose.">
+  <meta name="description" content="Two amniocentesis trainers that let you feel the needle: one on a Phantom Omni, one on a home-built spring rig. A project by Deepthy Rose Jose.">
   <meta name="theme-color" content="#f6f7f9">
   <title>PrIDESim &amp; SonoSim · Deepthy Rose Jose</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -34,30 +34,19 @@
     <header class="case-header">
       <a class="case-back" href="../research.html#projects">All projects</a>
       <h1>PrIDESim &amp; SonoSim</h1>
-      <p class="case-deck">Exploring physical feedback and immersive interaction for procedural training.</p>
-      <dl class="case-meta">
-        <div><dt>Context</dt><dd>IIT Madras / Industrial Consultancy & Sponsored Research (ICSR)</dd></div>
-        <div><dt>Period</dt><dd>SonoSim 2019–2020 · PrIDESim 2020–2022</dd></div>
-        <div><dt>My role</dt><dd>XR simulator development</dd></div>
-      </dl>
-      <div class="link-row"><a href="https://github.com/deepzrj/PrIDE-Ultrasound-Simulator">PrIDESim code</a><a href="https://github.com/deepzrj/Sonography-Simulator-using-HTC-Vive">SonoSim repository</a><a href="https://deepzrj.com/images/portfolio/1sonsim/2.mp4">Watch original demo</a></div>
+      <p class="case-deck">Two amniocentesis trainers that let you feel the needle: one on a Phantom Omni, one on a home-built spring rig.</p>
+      <div class="link-row"><a href="https://github.com/deepzrj/PrIDE-Ultrasound-Simulator">PrIDESim code</a><a href="https://github.com/deepzrj/Sonography-Simulator-using-HTC-Vive">SonoSim code</a><a href="https://deepzrj.com/images/portfolio/1sonsim/2.mp4">Original demo video</a></div>
     </header>
     <div class="case-gallery">
       <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/sonosim-probe.jpg"><source src="../assets/media/sonosim-probe.mp4" type="video/mp4"></video></div><figcaption>SonoSim: a tracked probe on a phantom drives the simulated ultrasound view.</figcaption></figure>
       <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/pridesim-slice.jpg"><source src="../assets/media/pridesim-slice.mp4" type="video/mp4"></video></div><figcaption>PrIDESim: an ultrasound slice through a 3D DICOM volume in Unity.</figcaption></figure>
-      <figure><div class="media"><img src="../assets/pridesim.png" alt="PrIDESim training setup." loading="lazy"></div><figcaption>PrIDESim training setup.</figcaption></figure>
+      <figure><div class="media"><img src="../assets/pridesim.png" alt="The PrIDESim training setup." loading="lazy"></div><figcaption>The PrIDESim training setup.</figcaption></figure>
     </div>
-    <p class="aside">Clips are short, silent excerpts of the original project recordings.</p>
     <div class="case-body">
-      <section><h2>The question</h2><p>How can an amniocentesis training simulator connect the visual information of ultrasound with the physical interaction of handling an instrument? This research explored desktop, haptic-device, and XR configurations.</p></section>
-<section><h2>PrIDESim: a simpler visualization pipeline</h2><p>I optimized a multi-step workflow with multiple software dependencies into a single-step process for volumetric visualization of 3D DICOM data. The training setup incorporated a 6-DOF Phantom Omni haptic device.</p><p>My work combined game-engine development, volumetric rendering, and haptic-system integration.</p></section>
-<section><h2>SonoSim: frugal physical feedback</h2><p>I developed an XR amniocentesis simulator using HTC Vive tracking and a frugal coil-spring force-feedback setup to emulate needle interaction. The original project materials also document Unity, C#, Arduino, and voice-coil actuator components.</p></section>
-<section><h2>Evaluation and what it establishes</h2><p>The study involved approximately 20 novices and experts. The original project page describes 13 participants at a diagnostic center and 7 in an industry setting, with face, content, and construct validation.</p><p>My CV reports that experts scored <strong>22.2% higher than novices</strong> in performance validity tests. This comparison supports differentiation between experience levels within the study; it does not establish a 22.2% improvement caused by training or a clinical outcome.</p><p>Clinical mentor: S. Suresh at Mediscan.</p></section>
-<section><h2>Code & artifacts</h2><p>The linked GitHub repositories contain historical project material. They are provided as implementation evidence; a reproducible installation guide and current hardware validation are not yet available.</p></section>
-      <div class="link-row case-next">
-        <a href="../research.html#projects">More projects</a>
-        <a href="mailto:deepzrj.official@gmail.com">Discuss this project</a>
-      </div>
+      <p>In amniocentesis, a clinician guides a needle into the amniotic sac while watching an ultrasound screen, so a trainer has to get both the image and the feel right. Between 2019 and 2022 I built two, with Dr. S. Suresh of Mediscan as clinical collaborator.</p>
+<section><h2>SonoSim, 2019–20</h2><p>SonoSim came first. HTC Vive tracking follows the probe on a phantom, and a low-cost coil-spring mechanism pushes back to imitate the needle going in. It is built in Unity and C#, with an Arduino and a voice-coil actuator.</p><p>We tested it with about 20 people, 13 at a diagnostic centre and 7 in industry, for face, content and construct validity. Experts scored 22.2% higher than novices.</p></section>
+<section><h2>PrIDESim, 2020–22</h2><p>PrIDESim uses a Phantom Omni, a 6-DOF haptic arm, and shows an ultrasound slice cut through a 3D DICOM volume in Unity. Getting a volume into the simulator used to take several steps across different tools; I turned that into a single step.</p></section>
+      <p class="case-next"><a href="../research.html#projects">More projects</a></p>
     </div>
   </main>
   <footer class="shell footer">

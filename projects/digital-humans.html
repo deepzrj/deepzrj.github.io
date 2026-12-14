@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Linking an interactive environment with a biomechanical model in real time. A project by Deepthy Rose Jose.">
+  <meta name="description" content="A digital human in Unity whose muscles are computed live by OpenSim. A project by Deepthy Rose Jose.">
   <meta name="theme-color" content="#f6f7f9">
-  <title>Digital-human simulation · Deepthy Rose Jose</title>
+  <title>Digital-Human Simulation · Deepthy Rose Jose</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,29 +33,17 @@
   <main class="shell case" id="main" tabindex="-1">
     <header class="case-header">
       <a class="case-back" href="../research.html#projects">All projects</a>
-      <h1>Digital-human simulation</h1>
-      <p class="case-deck">Linking an interactive environment with a biomechanical model in real time.</p>
-      <dl class="case-meta">
-        <div><dt>Context</dt><dd>Siemens R&D</dd></div>
-        <div><dt>Period</dt><dd>January–June 2024</dd></div>
-        <div><dt>My role</dt><dd>Research Intern</dd></div>
-      </dl>
-      <div class="link-row"><a href="../assets/resume_dec2026_deepthy.pdf">CV</a></div>
+      <h1>Digital-Human Simulation</h1>
+      <p class="case-deck">A digital human in Unity whose muscles are computed live by OpenSim.</p>
     </header>
     <div class="case-gallery">
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-muscles.jpg"><source src="../assets/media/digital-human-muscles.mp4" type="video/mp4"></video></div><figcaption>Muscle activation visualised on a Unity digital human (from the project presentation).</figcaption></figure>
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-openpose.jpg"><source src="../assets/media/digital-human-openpose.mp4" type="video/mp4"></video></div><figcaption>OpenPose body keypoints used as motion input (from the project presentation).</figcaption></figure>
+      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-muscles.jpg"><source src="../assets/media/digital-human-muscles.mp4" type="video/mp4"></video></div><figcaption>Muscle activation shown on the Unity digital human.</figcaption></figure>
+      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-openpose.jpg"><source src="../assets/media/digital-human-openpose.mp4" type="video/mp4"></video></div><figcaption>OpenPose body keypoints used as motion input.</figcaption></figure>
     </div>
-    <p class="aside">Clips are short, silent excerpts of the original project recordings.</p>
     <div class="case-body">
-      <section><h2>The problem</h2><p>Digital-human simulations need to connect the behavior of a physical body with an environment that engineers can inspect and interact with. At Siemens R&D, I worked on digital humans and biomechanical force analytics within the industrial metaverse.</p></section>
-<section><h2>My contribution</h2><p>I engineered real-time, full-duplex communication between Unity 3D and OpenSim using WebSocket. This integration supported synchronization between the interactive simulation and biomechanical tooling.</p><div class="flow"><div><strong>Unity 3D</strong><small>Interactive environment</small></div><div><strong>WebSocket ↔</strong><small>Bidirectional communication</small></div><div><strong>OpenSim</strong><small>Biomechanical simulation</small></div></div><p>I also contributed to research and development of digital-human simulation using biomechanical force analytics.</p></section>
-<section><h2>Related engineering experience</h2><p>At MulticoreWare, I independently designed the technical architecture of a patient-monitoring digital-twin prototype. It used avatars and gamified XR mechanics to present real-time vital monitoring. I delivered a functional prototype in two months while coordinating with embedded and cloud teams.</p><p>I also mentored interns and engineers on digital-twin development, including a factory conveyor-system twin.</p></section>
-<section><h2>Project scope</h2><p>This overview summarizes my role from my CV. The clips above are excerpts from my presentation on this work, and the diagram is a schematic of the reported integration. No latency benchmark, clinical outcome, or public code release is claimed.</p></section>
-      <div class="link-row case-next">
-        <a href="../research.html#projects">More projects</a>
-        <a href="mailto:deepzrj.official@gmail.com">Discuss this project</a>
-      </div>
+      <p>From January to June 2024 I was a research intern in the Simulations and Digital Twin group at Siemens R&amp;D, working on digital humans for industrial simulation. A virtual person moves through a Unity scene while a musculoskeletal model in OpenSim works out what their muscles are doing, for virtual sensing, contact-force estimation and biomechanical analysis.</p>
+<section><h2>Making two simulators talk</h2><p>Unity’s PhysX engine handles the physics of the scene; OpenSim handles the body. I built the bridge between them: a two-way WebSocket link with asynchronous processing, so each simulator runs at its own pace while the data between them stays in sync. Motion can come from OpenPose body keypoints, as in the second clip.</p><p>The work was selected for presentation at the Siemens Simulation &amp; Digital Twin Conference in Munich in 2024. My supervisors were Abhay Kumar and Matthieu Worm.</p></section>
+      <p class="case-next"><a href="../research.html#projects">More projects</a></p>
     </div>
   </main>
   <footer class="shell footer">
