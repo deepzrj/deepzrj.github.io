@@ -93,4 +93,26 @@
       }).observe(fresco);
     }
   }
+
+  // Home-page cat: sits while the page is still, runs towards you while scrolling down and
+  // away while scrolling up, and naps in its bed (petted by a robot) at the bottom.
+  // Without this script it simply sits; with reduced motion it never runs.
+  const pet = document.querySelector('.pet');
+  if (pet) {
+    let lastY = window.scrollY;
+    let timer = 0;
+    const atBottom = () => window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    const settle = () => { pet.dataset.state = atBottom() ? 'rest' : 'idle'; };
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y !== lastY) pet.dataset.dir = y > lastY ? 'down' : 'up';
+      lastY = y;
+      clearTimeout(timer);
+      if (atBottom()) { pet.dataset.state = 'rest'; return; }
+      if (!reduceMotion.matches) pet.dataset.state = 'run';
+      timer = setTimeout(settle, 220);
+    }, { passive: true });
+    window.addEventListener('resize', settle);
+    settle();
+  }
 })();

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e131b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Research by Deepthy Rose Jose: medical training simulators, digital humans with live biomechanics, AI-assisted mixed reality and haptics.">
   <meta property="og:title" content="Research · Deepthy Rose Jose">
   <meta property="og:description" content="Research by Deepthy Rose Jose: medical training simulators, digital humans with live biomechanics, AI-assisted mixed reality and haptics.">
@@ -15,7 +15,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -28,8 +28,9 @@
       <a class="wordmark" href="index.html">Deepthy Rose Jose</a>
       <nav class="nav" aria-label="Main">
         <a href="research.html" aria-current="page">Research</a>
-        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
         <a href="atelier.html">Atelier</a>
+        <a href="community.html">Community</a>
         <a href="assets/resume_dec2026_deepthy.pdf">CV</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -43,7 +44,7 @@
       <h1>Research</h1>
     </header>
     <section class="shell section section-first" id="projects" aria-labelledby="projects-title">
-      <h2 class="section-title" id="projects-title">Selected projects</h2>
+      <h2 class="px-title" id="projects-title">Research projects</h2>
       <div class="projects">
         <article class="project">
           <a class="project-media media schematic" href="projects/spatial-ai.html" tabindex="-1" aria-hidden="true">
@@ -92,10 +93,51 @@
           <div>
             <p class="venue">Haptics Lab &amp; ICSR, IIT Madras · 2019–22</p>
             <h3><a href="projects/haptic-simulation.html">PrIDESim &amp; SonoSim</a></h3>
-            <p>Amniocentesis trainers pairing volumetric ultrasound with force feedback: a Phantom Omni setup and a frugal coil-spring rig tracked with HTC Vive. In a ~20-person study, experts scored 22.2% higher than novices.</p>
+            <p>Amniocentesis trainers pairing volumetric ultrasound with force feedback: a Phantom Omni setup and a frugal coil-spring rig tracked with HTC Vive. In tests with 13 experts and 7 novices, experts scored 22.2% higher.</p>
           </div>
         </article>
       </div>
+    </section>
+
+    <section class="shell section" id="publications" aria-labelledby="pubs-title">
+      <h2 class="px-title" id="pubs-title">Publications</h2>
+      <p class="section-intro">Also on <a href="https://scholar.google.com/citations?user=qNTM8xYAAAAJ">Google Scholar</a>.</p>
+      <article class="pub">
+        <div class="pub-media media" aria-hidden="true">
+          <video muted loop playsinline preload="none" poster="assets/media/cardiosim-4d.jpg"><source src="assets/media/cardiosim-4d.mp4" type="video/mp4"></video>
+        </div>
+        <div class="pub-text">
+          <p class="venue">HCII 2025 · Springer LNCS 16339 · 2026</p>
+          <h3><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</a></h3>
+          <p class="authors"><strong>Deepthy Rose Jose</strong>, Venkataseshan Sundaram, M. Manivannan</p>
+          <p class="pub-links"><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Paper</a> <a href="projects/echosim4d.html">Project</a> <a href="assets/publications.bib">BibTeX</a></p>
+          <details class="cite">
+            <summary>Cite</summary>
+            <pre>Jose, D. R., Sundaram, V., &amp; Manivannan, M. (2026). Designing XR Training
+Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization.
+HCI International 2025 – Late Breaking Papers, LNCS 16339, 261–277.
+https://doi.org/10.1007/978-3-032-13012-9_19</pre>
+          </details>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="pub-media media" aria-hidden="true">
+          <img src="assets/cardiosim.png" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <p class="venue">arXiv preprint · 2024</p>
+          <h3><a href="https://arxiv.org/abs/2412.06271">EchoSim4D: A Proof-of-Concept Gamified XR Echocardiography Training Simulator for Neonates using 4D Ultrasound Volume</a></h3>
+          <p class="authors"><strong>Deepthy Rose Jose</strong>, Venkataseshan Sundaram, M. Manivannan</p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2412.06271">arXiv</a> <a href="projects/echosim4d.html">Project</a> <a href="assets/publications.bib">BibTeX</a></p>
+          <details class="cite">
+            <summary>Cite</summary>
+            <pre>Jose, D. R., Sundaram, V., &amp; Manivannan, M. (2024). EchoSim4D: A
+Proof-of-Concept Gamified XR Echocardiography Training Simulator for Neonates
+using 4D Ultrasound Volume. arXiv:2412.06271.
+https://arxiv.org/abs/2412.06271</pre>
+          </details>
+        </div>
+      </article>
     </section>
   </main>
 

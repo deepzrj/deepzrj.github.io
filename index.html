@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e131b" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="Deepthy Rose Jose: research engineer working on XR, haptics, medical simulation, digital humans and spatial AI.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Deepthy Rose Jose builds XR systems, haptic medical simulators and physics-based digital humans, and is turning toward physical intelligence and human-robot interaction.">
   <meta property="og:title" content="Deepthy Rose Jose">
-  <meta property="og:description" content="Deepthy Rose Jose: research engineer working on XR, haptics, medical simulation, digital humans and spatial AI.">
+  <meta property="og:description" content="Deepthy Rose Jose builds XR systems, haptic medical simulators and physics-based digital humans, and is turning toward physical intelligence and human-robot interaction.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://deepzrj.github.io/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -15,7 +15,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -28,8 +28,9 @@
       <a class="wordmark" href="index.html" aria-current="page">Deepthy Rose Jose</a>
       <nav class="nav" aria-label="Main">
         <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
         <a href="atelier.html">Atelier</a>
+        <a href="community.html">Community</a>
         <a href="assets/resume_dec2026_deepthy.pdf">CV</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -40,32 +41,48 @@
 
   <main id="main" tabindex="-1">
     <section class="shell hero" aria-labelledby="name">
-      <h1 id="name">Deepthy Rose Jose</h1>
-      <div class="intro">
-        <p>I am a senior software engineer in the Applied AI &amp; Data Engineering team at <a href="https://multicorewareinc.com/">MulticoreWare</a>, where I work on AI-assisted XR and avatar reconstruction. I am broadly interested in physical intelligence, human-robot interaction and AI, especially in how embodied systems perceive people and physically interact with them.</p>
-        <p>Before joining MulticoreWare, I completed my MS (Research) in Applied Mechanics in the Haptics Lab at IIT Madras, building haptic and XR simulators for ultrasound and echocardiography training. During my MS, I was also a research intern at Siemens R&amp;D, streaming OpenSim biomechanics into Unity to drive digital humans in real time. Along the way, I was selected for the <a href="https://www.ficci.in/public/press_release_details/4697">Meta XR Open Source Fellowship</a>, the <a href="https://www.unrealengine.com/blog/check-out-the-sizzle-reel-from-the-most-recent-women-creators-program">Epic Games Women Creators Program</a> and the Micron Global Women Mentorship Program. Earlier, I was a summer research affiliate at Georgia Tech.</p>
-        <p>Beyond research, I am an active public speaker with Toastmasters International and am involved in animal welfare and mental-health advocacy. My speaking has won several Toastmasters awards, my animal-welfare work earned the Rising Star Award from Bhumi NGO with Blue Cross of India, and I served as an EduPsych Mental Health Ambassador.</p>
+      <div>
+        <p class="hello">Hi, I’m</p>
+        <h1 id="name">Deepthy Rose Jose</h1>
+        <div class="intro">
+          <p>I like creating systems. What draws me in is the architecture underneath an experience: deciding what a system has to sense, compute and render so that something feels real to the person inside it. I care less about any one technology than about that whole chain, and about the person at the end of it.</p>
+          <p>Lately that question has pulled me toward robots, and how embodied systems perceive people and act alongside them. I’m a senior software engineer at <a href="https://multicorewareinc.com/">MulticoreWare</a>, building AI-assisted XR and photorealistic avatars, and in my own research I’m testing whether editing a vision-language model’s reasoning changes how a robot acts. Before that I did my MS (Research) at IIT Madras, building haptic and XR simulators for ultrasound training, and interned at Siemens R&amp;D on physics-based digital humans. Earlier, I was a summer research affiliate in the Augmented Environments Lab at Georgia Tech.</p>
+          <p>I’m a storyteller at heart. Away from the desk I speak with Toastmasters, where I’ve won several speaking awards, and I volunteer for animal welfare, the cause I care about most; that work earned the Rising Star Award from Bhumi NGO with Blue Cross of India. I’ve also served as an EduPsych Mental Health Ambassador, and I love dancing and games.</p>
+        </div>
       </div>
+      <figure class="portrait">
+        <div class="portrait-frame"><img src="assets/portrait.jpg" alt="Deepthy Rose Jose, smiling, in a white shirt" width="1280" height="1280"></div>
+      </figure>
+    </section>
+
+    <section class="shell section home-section" id="news" aria-labelledby="news-title">
+      <h2 class="px-title" id="news-title">News &amp; accomplishments</h2>
+      <ol class="news" role="list">
+        <li><time datetime="2025-05">May 2025</time><p>First-author paper <a href="https://doi.org/10.1007/978-3-032-13012-9_19">Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</a> accepted at HCII 2025.</p><img class="news-thumb" src="assets/media/cardiosim-4d.jpg" alt="" loading="lazy"></li>
+        <li><time datetime="2024-11">Nov 2024</time><p>Hosted <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2067299&amp;lang=2&amp;reg=48">XR Summit 2024</a>, an academia–industry XR summit at IIT Madras.</p></li>
+        <li><time datetime="2024-09">Sep 2024</time><p>Joined MulticoreWare as a senior software engineer.</p></li>
+        <li><time datetime="2024">2024</time><p>Research on physics-based digital-human simulation selected for presentation at the Siemens Simulation &amp; Digital Twin Conference in Munich.</p></li>
+        <li><time datetime="2024-01">Jan 2024</time><p>Started a research internship at Siemens R&amp;D.</p></li>
+        <li><time datetime="2023-09">Sep 2023</time><p>Selected for the <a href="https://www.unrealengine.com/blog/check-out-the-sizzle-reel-from-the-most-recent-women-creators-program">Epic Games Women Creators Program</a>, one of 80 women from 13 countries.</p></li>
+        <li><time datetime="2023-04">Apr 2023</time><p>Selected as a <a href="https://www.ficci.in/public/press_release_details/4697">Meta XR Open Source Fellow</a>, one of 100 fellows chosen from over 2,800 applications.</p></li>
+        <li><time datetime="2021">2021</time><p>Selected for the Micron Global Women Mentorship Program, a cohort of 100 women.</p></li>
+        <li><time datetime="2020">2020</time><p>Selected as an EduPsych Mental Health Ambassador for a year-long awareness and advocacy programme.</p></li>
+      </ol>
+    </section>
+
+    <section class="shell section home-section contact" id="contact" aria-labelledby="contact-title">
+      <h2 class="px-title" id="contact-title">Say hello</h2>
+      <p>I’m always happy to talk about simulation, XR and robots. Email is the quickest way to reach me: <a href="mailto:deepzrj.official@gmail.com">deepzrj.official@gmail.com</a></p>
       <ul class="contact-row" role="list">
-        <li><a href="mailto:deepzrj.official@gmail.com">Email</a></li>
         <li><a href="assets/resume_dec2026_deepthy.pdf">CV</a></li>
         <li><a href="https://github.com/deepzrj">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/deepthyjose/">LinkedIn</a></li>
         <li><a href="https://scholar.google.com/citations?user=qNTM8xYAAAAJ">Google Scholar</a></li>
       </ul>
     </section>
-
-    <section class="shell section home-section" id="news" aria-labelledby="news-title">
-      <h2 class="section-title" id="news-title">News</h2>
-      <ol class="news" role="list">
-        <li><time datetime="2025-05">May 2025</time><p>First-author paper <a href="https://doi.org/10.1007/978-3-032-13012-9_19">Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</a> accepted at HCII 2025.</p></li>
-        <li><time datetime="2024-09">Sep 2024</time><p>Joined MulticoreWare as a senior software engineer.</p></li>
-        <li><time datetime="2024-01">Jan 2024</time><p>Started a research internship at Siemens R&amp;D.</p></li>
-        <li><time datetime="2023-09">Sep 2023</time><p>Selected for the Epic Games Women Creators Program.</p></li>
-        <li><time datetime="2023-04">Apr 2023</time><p>Selected as a Meta XR Open Source Fellow.</p></li>
-      </ol>
-    </section>
   </main>
+
+  <div class="pet" data-state="idle" aria-hidden="true"><div class="pet-sprite"></div></div>
 
   <footer class="shell footer">
     <p>© <span id="year">2026</span> Deepthy Rose Jose</p>

@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A neonatal echocardiography trainer: a 3D-printed probe drives a live 4D ultrasound volume in Unity. A project by Deepthy Rose Jose.">
-  <meta name="theme-color" content="#f6f7f9">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <title>CardioSim / EchoSim4D · Deepthy Rose Jose</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
   <script src="../theme.js"></script>
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
@@ -21,8 +22,9 @@
       <a class="wordmark" href="../index.html">Deepthy Rose Jose</a>
       <nav class="nav" aria-label="Main">
         <a href="../research.html" aria-current="page">Research</a>
-        <a href="../publications.html">Publications</a>
+        <a href="../projects.html">Projects</a>
         <a href="../atelier.html">Atelier</a>
+        <a href="../community.html">Community</a>
         <a href="../assets/resume_dec2026_deepthy.pdf">CV</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -35,18 +37,21 @@
       <a class="case-back" href="../research.html#projects">All projects</a>
       <h1>CardioSim / EchoSim4D</h1>
       <p class="case-deck">A neonatal echocardiography trainer: a 3D-printed probe drives a live 4D ultrasound volume in Unity.</p>
-      <div class="link-row"><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Paper</a><a href="https://arxiv.org/abs/2412.06271">Preprint</a><a href="../assets/publications.bib">BibTeX</a><a href="https://deepzrj.com/images/portfolio/3cardiosim/4.mp4">Original demo video</a></div>
+      <p class="case-tools"><span class="px-label">Tools used</span> Unity · C# · VTK · 4D DICOM · 3D Slicer · Blender · MPU-6050 · Hall-effect sensors · 3D printing</p>
+      <div class="link-row"><a href="https://doi.org/10.1007/978-3-032-13012-9_19">Paper</a><a href="https://arxiv.org/abs/2412.06271">Preprint</a><a href="../assets/publications.bib">BibTeX</a></div>
     </header>
-    <div class="case-gallery">
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/cardiosim-4d.jpg"><source src="../assets/media/cardiosim-4d.mp4" type="video/mp4"></video></div><figcaption>A 4D ultrasound volume streamed through VTK and resliced in real time in Unity.</figcaption></figure>
-      <figure><div class="media"><img src="../assets/cardiosim.png" alt="The CardioSim interface, with ultrasound views and the virtual probe." loading="lazy"></div><figcaption>The CardioSim interface, with ultrasound views and the virtual probe.</figcaption></figure>
-    </div>
-    <div class="case-body">
-      <p>CardioSim was my master’s project at IIT Madras: a simulator for targeted neonatal echocardiography. You move a physical probe, and the ultrasound view on screen follows it through a heart volume that changes over time.</p>
+    <div class="case-layout">
+      <div class="case-media">
+        <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/cardiosim-4d.jpg"><source src="../assets/media/cardiosim-4d.mp4" type="video/mp4"></video></div><figcaption>A 4D ultrasound volume streamed through VTK and resliced in real time in Unity.</figcaption></figure>
+        <figure><div class="media"><img src="../assets/cardiosim.png" alt="The CardioSim interface, with ultrasound views and the virtual probe." loading="lazy"></div><figcaption>The CardioSim interface, with ultrasound views and the virtual probe.</figcaption></figure>
+      </div>
+      <div class="case-body">
+        <p>CardioSim was my master’s project at IIT Madras: a simulator for targeted neonatal echocardiography. You move a physical probe, and the ultrasound view on screen follows it through a heart volume that changes over time.</p>
 <section><h2>How it works</h2><p>The ultrasound data is 4D: a 3D DICOM volume recorded over time. I wrote the pipeline that carries those voxels from the Visualization Toolkit (VTK) into Unity in C# and renders them in real time, so the view can be resliced as the probe moves. The probe is 3D-printed, with an MPU-6050 motion sensor and Hall-effect sensors inside, and works alongside a 3-DOF haptic system.</p></section>
 <section><h2>Testing it with clinicians</h2><p>With my clinical mentor, Dr. Venkataseshan Sundaram at PGIMER Chandigarh, I designed a validation study with 10 postgraduate medical trainees, who assessed the simulator on several dimensions of validity, and I ran the statistical analysis.</p></section>
 <section><h2>Papers</h2><p>The simulator is described in <a href="https://doi.org/10.1007/978-3-032-13012-9_19">Designing XR Training Simulator for Neonatal Echocardiography: Dynamic Ultrasound-Based Visualization</a> (HCII 2025, Springer LNCS). <a href="https://arxiv.org/abs/2412.06271">EchoSim4D</a>, a preprint on arXiv, describes a later, gamified version of the trainer.</p></section>
-      <p class="case-next"><a href="../research.html#projects">More projects</a></p>
+        <p class="case-next"><a href="../research.html#projects">More projects</a></p>
+      </div>
     </div>
   </main>
   <footer class="shell footer">

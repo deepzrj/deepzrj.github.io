@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Two amniocentesis trainers that let you feel the needle: one on a Phantom Omni, one on a home-built spring rig. A project by Deepthy Rose Jose.">
-  <meta name="theme-color" content="#f6f7f9">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <title>PrIDESim &amp; SonoSim · Deepthy Rose Jose</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
   <script src="../theme.js"></script>
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
@@ -21,8 +22,9 @@
       <a class="wordmark" href="../index.html">Deepthy Rose Jose</a>
       <nav class="nav" aria-label="Main">
         <a href="../research.html" aria-current="page">Research</a>
-        <a href="../publications.html">Publications</a>
+        <a href="../projects.html">Projects</a>
         <a href="../atelier.html">Atelier</a>
+        <a href="../community.html">Community</a>
         <a href="../assets/resume_dec2026_deepthy.pdf">CV</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -35,18 +37,21 @@
       <a class="case-back" href="../research.html#projects">All projects</a>
       <h1>PrIDESim &amp; SonoSim</h1>
       <p class="case-deck">Two amniocentesis trainers that let you feel the needle: one on a Phantom Omni, one on a home-built spring rig.</p>
-      <div class="link-row"><a href="https://github.com/deepzrj/PrIDE-Ultrasound-Simulator">PrIDESim code</a><a href="https://github.com/deepzrj/Sonography-Simulator-using-HTC-Vive">SonoSim code</a><a href="https://deepzrj.com/images/portfolio/1sonsim/2.mp4">Original demo video</a></div>
+      <p class="case-tools"><span class="px-label">Tools used</span> Unity · C# · HTC Vive · Phantom Omni · Arduino · Voice-coil actuator · 3D DICOM</p>
+      <div class="link-row"><a href="https://github.com/deepzrj/PrIDE-Ultrasound-Simulator">PrIDESim code</a><a href="https://github.com/deepzrj/Sonography-Simulator-using-HTC-Vive">SonoSim code</a></div>
     </header>
-    <div class="case-gallery">
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/sonosim-probe.jpg"><source src="../assets/media/sonosim-probe.mp4" type="video/mp4"></video></div><figcaption>SonoSim: a tracked probe on a phantom drives the simulated ultrasound view.</figcaption></figure>
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/pridesim-slice.jpg"><source src="../assets/media/pridesim-slice.mp4" type="video/mp4"></video></div><figcaption>PrIDESim: an ultrasound slice through a 3D DICOM volume in Unity.</figcaption></figure>
-      <figure><div class="media"><img src="../assets/pridesim.png" alt="The PrIDESim training setup." loading="lazy"></div><figcaption>The PrIDESim training setup.</figcaption></figure>
-    </div>
-    <div class="case-body">
-      <p>In amniocentesis, a clinician guides a needle into the amniotic sac while watching an ultrasound screen, so a trainer has to get both the image and the feel right. Between 2019 and 2022 I built two, with Dr. S. Suresh of Mediscan as clinical collaborator.</p>
-<section><h2>SonoSim, 2019–20</h2><p>SonoSim came first. HTC Vive tracking follows the probe on a phantom, and a low-cost coil-spring mechanism pushes back to imitate the needle going in. It is built in Unity and C#, with an Arduino and a voice-coil actuator.</p><p>We tested it with about 20 people, 13 at a diagnostic centre and 7 in industry, for face, content and construct validity. Experts scored 22.2% higher than novices.</p></section>
+    <div class="case-layout">
+      <div class="case-media">
+        <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/sonosim-probe.jpg"><source src="../assets/media/sonosim-probe.mp4" type="video/mp4"></video></div><figcaption>SonoSim: a tracked probe on a phantom drives the simulated ultrasound view.</figcaption></figure>
+        <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/pridesim-slice.jpg"><source src="../assets/media/pridesim-slice.mp4" type="video/mp4"></video></div><figcaption>PrIDESim: an ultrasound slice through a 3D DICOM volume in Unity.</figcaption></figure>
+        <figure><div class="media"><img src="../assets/pridesim.png" alt="The PrIDESim training setup." loading="lazy"></div><figcaption>The PrIDESim training setup.</figcaption></figure>
+      </div>
+      <div class="case-body">
+        <p>In amniocentesis, a clinician guides a needle into the amniotic sac while watching an ultrasound screen, so a trainer has to get both the image and the feel right. Between 2019 and 2022 I built two, with Dr. S. Suresh of Mediscan as clinical collaborator.</p>
+<section><h2>SonoSim, 2019–20</h2><p>SonoSim came first. HTC Vive tracking follows the probe on a phantom, and a low-cost coil-spring mechanism pushes back to imitate the needle going in. It is built in Unity and C#, with an Arduino and a voice-coil actuator.</p><p>We tested it with 20 people, 13 experts and 7 novices, for face, content and construct validity. Experts scored 22.2% higher than novices.</p></section>
 <section><h2>PrIDESim, 2020–22</h2><p>PrIDESim uses a Phantom Omni, a 6-DOF haptic arm, and shows an ultrasound slice cut through a 3D DICOM volume in Unity. Getting a volume into the simulator used to take several steps across different tools; I turned that into a single step.</p></section>
-      <p class="case-next"><a href="../research.html#projects">More projects</a></p>
+        <p class="case-next"><a href="../research.html#projects">More projects</a></p>
+      </div>
     </div>
   </main>
   <footer class="shell footer">

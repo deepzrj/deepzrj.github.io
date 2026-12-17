@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A digital human in Unity whose muscles are computed live by OpenSim. A project by Deepthy Rose Jose.">
-  <meta name="theme-color" content="#f6f7f9">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <title>Digital-Human Simulation · Deepthy Rose Jose</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
   <script src="../theme.js"></script>
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
@@ -21,8 +22,9 @@
       <a class="wordmark" href="../index.html">Deepthy Rose Jose</a>
       <nav class="nav" aria-label="Main">
         <a href="../research.html" aria-current="page">Research</a>
-        <a href="../publications.html">Publications</a>
+        <a href="../projects.html">Projects</a>
         <a href="../atelier.html">Atelier</a>
+        <a href="../community.html">Community</a>
         <a href="../assets/resume_dec2026_deepthy.pdf">CV</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -35,15 +37,18 @@
       <a class="case-back" href="../research.html#projects">All projects</a>
       <h1>Digital-Human Simulation</h1>
       <p class="case-deck">A digital human in Unity whose muscles are computed live by OpenSim.</p>
+      <p class="case-tools"><span class="px-label">Tools used</span> Unity · PhysX · OpenSim · WebSocket · OpenPose</p>
     </header>
-    <div class="case-gallery">
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-muscles.jpg"><source src="../assets/media/digital-human-muscles.mp4" type="video/mp4"></video></div><figcaption>Muscle activation shown on the Unity digital human.</figcaption></figure>
-      <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-openpose.jpg"><source src="../assets/media/digital-human-openpose.mp4" type="video/mp4"></video></div><figcaption>OpenPose body keypoints used as motion input.</figcaption></figure>
-    </div>
-    <div class="case-body">
-      <p>From January to June 2024 I was a research intern in the Simulations and Digital Twin group at Siemens R&amp;D, working on digital humans for industrial simulation. A virtual person moves through a Unity scene while a musculoskeletal model in OpenSim works out what their muscles are doing, for virtual sensing, contact-force estimation and biomechanical analysis.</p>
+    <div class="case-layout">
+      <div class="case-media">
+        <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-muscles.jpg"><source src="../assets/media/digital-human-muscles.mp4" type="video/mp4"></video></div><figcaption>Muscle activation shown on the Unity digital human.</figcaption></figure>
+        <figure><div class="media"><video controls muted loop playsinline preload="metadata" poster="../assets/media/digital-human-openpose.jpg"><source src="../assets/media/digital-human-openpose.mp4" type="video/mp4"></video></div><figcaption>OpenPose body keypoints used as motion input.</figcaption></figure>
+      </div>
+      <div class="case-body">
+        <p>From January to June 2024 I was a research intern in the Simulations and Digital Twin group at Siemens R&amp;D, working on digital humans for industrial simulation. A virtual person moves through a Unity scene while a musculoskeletal model in OpenSim works out what their muscles are doing, for virtual sensing, contact-force estimation and biomechanical analysis.</p>
 <section><h2>Making two simulators talk</h2><p>Unity’s PhysX engine handles the physics of the scene; OpenSim handles the body. I built the bridge between them: a two-way WebSocket link with asynchronous processing, so each simulator runs at its own pace while the data between them stays in sync. Motion can come from OpenPose body keypoints, as in the second clip.</p><p>The work was selected for presentation at the Siemens Simulation &amp; Digital Twin Conference in Munich in 2024. My supervisors were Abhay Kumar and Matthieu Worm.</p></section>
-      <p class="case-next"><a href="../research.html#projects">More projects</a></p>
+        <p class="case-next"><a href="../research.html#projects">More projects</a></p>
+      </div>
     </div>
   </main>
   <footer class="shell footer">
